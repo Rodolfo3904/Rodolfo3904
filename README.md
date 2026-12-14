@@ -1,10 +1,8 @@
 # Rodolfo Albuquerque
 
-### Empreendedor digital • Desenvolvedor de soluções com IA • Criador do BOT MASTER
+### Empreendedor digital • Desenvolvedor de soluções com IA • Especialista em Speedway Virtual
 
-Transformo ideias em projetos digitais: sistemas, aplicativos, automações, inteligência artificial e ferramentas para negócios. Também atuo no universo do Speedway Virtual, como tipster e criador de robôs de sinais.
-
-[Instagram — Speedway Filtradas VIP](https://www.instagram.com/speedwayfiltradas_vip/) · [Telegram — Speedway Filtradas](https://t.me/speedwayfiltradasfree) · [GitHub](https://github.com/Rodolfo3904)
+Transformo ideias em projetos digitais: sistemas, aplicativos, automações e inteligência artificial. Também sou criador do **BOT MASTER**, com atuação no desenvolvimento de ferramentas de sinais para o universo do Speedway Virtual.
 
 ---
 
@@ -12,23 +10,25 @@ Transformo ideias em projetos digitais: sistemas, aplicativos, automações, int
 
 - **Tecnologia, IA e automação:** criação de sites, sistemas, aplicativos, chatbots e soluções digitais.
 - **SaaS e negócios locais:** plataformas para lojas, restaurantes, pedidos, gestão e operações de entrega.
-- **Speedway Virtual e tipster:** análise de mercados virtuais e desenvolvimento de ferramentas de apoio.
-- **Robôs de sinais:** criador do **BOT MASTER**, com projetos voltados a Aviator e futebol virtual.
+- **Speedway Virtual:** especialista no segmento, tipster e criador de ferramentas de apoio à análise.
+- **BOT MASTER:** desenvolvimento de robôs de sinais para Aviator e futebol virtual.
 - **Comércio digital:** experiências de venda online, lojas virtuais e projetos personalizados.
 
-## 🧠 BOT MASTER | Speedway Filtradas
+## 🏁 Speedway Virtual | BOT MASTER
 
-Sou criador do **BOT MASTER**, projeto de robôs de sinais para mercados de apostas virtuais, incluindo:
+Sou especialista em **Speedway Virtual** e criador do **BOT MASTER**, projeto de robôs de sinais voltados a:
 
 - Aviator;
 - Futebol virtual;
 - Ferramentas e conteúdos relacionados ao Speedway Virtual.
 
-Acompanho e compartilho análises e sinais por meio da marca **Speedway Filtradas**.
+A marca **Speedway Filtradas** reúne minhas análises, conteúdos e atividades nesse segmento.
 
 **Instagram:** [@speedwayfiltradas_vip](https://www.instagram.com/speedwayfiltradas_vip/)
 
-**Aviso:** os sinais e ferramentas são recursos de análise; não garantem resultados ou lucro. Apostas envolvem risco financeiro.
+**Telegram:** [Canal gratuito Speedway Filtradas](https://t.me/speedwayfiltradasfree)
+
+> Os sinais e ferramentas são recursos de análise e não garantem resultados ou lucro. Apostas envolvem risco financeiro.
 
 ## 🛠️ Portfólio de projetos
 
@@ -46,8 +46,8 @@ Acompanho e compartilho análises e sinais por meio da marca **Speedway Filtrada
 - **Publicado:** versão disponível publicamente para acesso ou utilização.
 - **Em evolução:** projeto já estruturado ou funcional, que continua recebendo melhorias e novas funcionalidades.
 - **Em desenvolvimento:** construção ou integração ainda em andamento; não deve ser considerado produto finalizado.
-- **Projetos em desenvolvimento:** a marca ou iniciativa reúne soluções que ainda estão sendo construídas.
-- **Projeto no GitHub:** há um repositório de código associado; isso, por si só, não significa que exista uma versão publicada ou pronta para uso.
+- **Projetos em desenvolvimento:** marca ou iniciativa com soluções ainda em construção.
+- **Projeto no GitHub:** existe um repositório de código associado; isso não significa, por si só, que exista uma versão publicada ou pronta para uso.
 
 ## 💻 Tecnologias e ferramentas
 
