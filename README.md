@@ -41,6 +41,14 @@ Acompanho e compartilho análises e sinais por meio da marca **Speedway Filtrada
 | [MASTER DIGITAL](https://github.com/Rodolfo3904/Master-digital-SaaS) | Projeto de gestão e soluções digitais para empresas | Projeto no GitHub |
 | [Mentoria Filtradas](https://github.com/Rodolfo3904/mentoria-filtradas) | Conteúdo e projeto ligado ao Speedway Virtual | Projeto no GitHub |
 
+### 📌 Como interpretar os status
+
+- **Publicado:** versão disponível publicamente para acesso ou utilização.
+- **Em evolução:** projeto já estruturado ou funcional, que continua recebendo melhorias e novas funcionalidades.
+- **Em desenvolvimento:** construção ou integração ainda em andamento; não deve ser considerado produto finalizado.
+- **Projetos em desenvolvimento:** a marca ou iniciativa reúne soluções que ainda estão sendo construídas.
+- **Projeto no GitHub:** há um repositório de código associado; isso, por si só, não significa que exista uma versão publicada ou pronta para uso.
+
 ## 💻 Tecnologias e ferramentas
 
 Kotlin · Jetpack Compose · JavaScript · TypeScript · React · Vite · Node.js · Firebase · Firestore · GitHub · Railway · Vercel · Inteligência Artificial
